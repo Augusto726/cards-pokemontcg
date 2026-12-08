@@ -1,0 +1,26 @@
+* {
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    color: white;
+}
+
+#header-g {
+    display: flex;
+    justify-content: space-between;
+    background-color: #387af5;
+    margin: 1%;
+    padding: 1%;
+}
+
+#header-direita {
+    display: flex;
+    gap: 10px;
+}
+
+a {
+    color: rgb(221, 218, 218);
+}
