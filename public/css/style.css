@@ -19,6 +19,12 @@ main {
 #header-direita {
     display: flex;
     gap: 10px;
+    text-align: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;    
 }
 
 a {
