@@ -1,0 +1,158 @@
+* {
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    color: white;
+}
+
+#header-g {
+    display: flex;
+    justify-content: space-between;
+    background-color: #EE99AC;
+    margin: 1%;
+    padding: 1%;
+    border-radius: 20px;
+    color: white;
+}
+
+#header-direita {
+    display: flex;
+    gap: 25px;
+    text-align: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+}
+
+a {
+    color: rgb(235, 234, 234);
+    font-size: 20px;
+    text-decoration: none;
+    transition: 200ms ease;
+}
+
+a:hover {
+    font-size: 25px;
+    color: rgb(253, 253, 253);
+}
+
+body {
+    background-color: #f8dee6;
+    color: white;
+    font-family: sans-serif;
+}
+
+#titulo {
+    background-color: #EE99AC;
+    text-align: center;
+    width: 35%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 1%;
+    font-size: 40px;
+    border-radius: 15px;
+}
+
+#galeria {
+    display: flex;
+    gap: 25px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content:center;
+    justify-content:space-evenly;
+}
+
+.card{
+    background-color: #EE99AC;
+    width: 30%;
+    padding: 1%;
+    border-radius: 15px;
+}
+
+.card p {
+    font-size: 20px;
+}
+
+.card img {
+    height: auto;
+    width: 400px;
+    border-radius: 15px;
+}
+
+.cards-imagem {
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 30px;
+    text-align: center;
+}
+
+.card:hover {
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+    transition: 0.4s ease;
+}
+
+footer {
+    background-color: #EE99AC;
+    color: white;
+    margin: 20px;
+    padding: 30px 20px 15px 20px;
+    border-radius: 20px;
+    transition: 200ms ease;
+}
+
+
+footer:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+
+#footer-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+
+.footer-coluna {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.footer-coluna h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    border-bottom: 2px solid #f08098;
+    padding-bottom: 5px;
+}
+
+
+.footer-coluna p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #e6eeff;
+}
+
+
+.footer-coluna a {
+    font-size: 15px;
+    color: rgb(235, 234, 234);
+    text-decoration: none;
+    width: 200px;
+    transition: 400ms ease;
+}
+
+.footer-coluna a:hover {
+    font-size: 25px;
+    color: rgb(253, 253, 253);
+}
