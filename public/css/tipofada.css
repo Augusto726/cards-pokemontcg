@@ -1,0 +1,177 @@
+* {
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffcefd;
+    font-family: sans-serif;
+}
+
+main {
+    color: white;
+}
+
+#header-g {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fc65f4;
+    margin: 1%;
+    padding: 1%;
+    border-radius: 20px;
+}
+
+#header-direita {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+a {
+    color: rgb(221, 218, 218);
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+a:hover {
+    font-size: 23px;
+    color: rgb(253, 253, 253);
+}
+
+#titulo {
+    background-color: #ff52f1;
+    text-align: center;
+    width: fit-content;
+    min-width: 35%;
+    margin: 20px auto;
+    padding: 15px 30px;
+    font-size: 28px;
+    border-radius: 15px;
+}
+
+/* Galeria ajustada para o ID correto e com quebra de linha (3 cards por linha) */
+#galeria-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Define a largura de cada coluna/card (3 por linha) */
+.container-card {
+    width: calc(33.333% - 25px);
+    min-width: 280px;
+    display: flex;
+}
+
+.card {
+    background-color: #fc65f4;
+    width: 100%;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+}
+
+.cards-imagem {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.card h3 {
+    font-size: 28px;
+    text-align: center;
+    text-transform: capitalize;
+    margin: 5px 0;
+}
+
+.card p {
+    font-size: 18px;
+}
+
+/* Estilo para as badges de tipo */
+.badge {
+    display: inline-block;
+    background-color: #ff52f1;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 14px;
+    margin-right: 5px;
+    text-transform: capitalize;
+}
+
+/* Mensagens de carregamento e erro */
+.loading, .erro {
+    font-size: 24px;
+    background-color: #ff52f1;
+    padding: 20px 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+footer {
+    background-color: #ff52f1;
+    color: white;
+    margin: 20px;
+    padding: 30px 20px 15px 20px;
+    border-radius: 20px;
+    transition: 200ms ease;
+}
+
+footer:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+#footer-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-coluna {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-coluna h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    border-bottom: 2px solid #ff33ee;
+    padding-bottom: 5px;
+}
+
+.footer-coluna p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #e6eeff;
+}
+
+.footer-coluna a {
+    font-size: 15px;
+    color: rgb(221, 218, 218);
+    text-decoration: none;
+    width: 200px;
+    transition: 400ms ease;
+}

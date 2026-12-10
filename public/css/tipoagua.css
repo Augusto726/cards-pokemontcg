@@ -15,6 +15,7 @@ main {
     margin: 1%;
     padding: 1%;
     border-radius: 20px;
+    color: white;
 }
 
 #header-direita {
@@ -32,6 +33,7 @@ a {
     color: rgb(221, 218, 218);
     font-size: 20px;
     text-decoration: none;
+    transition: 200ms ease;
 }
 
 a:hover {
@@ -41,6 +43,7 @@ a:hover {
 
 body {
     background-color: #87d9ff;
+    font-family: sans-serif;
 }
 
 #titulo {
@@ -100,12 +103,12 @@ footer {
     margin: 20px;
     padding: 30px 20px 15px 20px;
     border-radius: 20px;
+    transition: 200ms ease;
 }
 
 
 footer:hover {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-    transition: 200ms ease;
 }
 
 
@@ -146,4 +149,9 @@ footer:hover {
     text-decoration: none;
     width: 200px;
     transition: 400ms ease;
+}
+
+.footer-coluna a:hover {
+    font-size: 25px;
+    color: rgb(253, 253, 253);
 }
