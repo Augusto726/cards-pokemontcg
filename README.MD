@@ -1,9 +1,11 @@
 #  Cards Pokémon TCG — Especificação de Requisitos e Regras de Negócio
 
-
 Este documento formaliza o levantamento completo de requisitos funcionais, não funcionais e regras de negócio aplicados ao desenvolvimento da aplicação web de cartas colecionáveis Pokémon consumindo dados dinâmicos da **PokéAPI**.
 
 
+#  Cards Pokémon TCG — Especificação de Requisitos e Regras de Negócio (Da PokéAPI)
+
+Aplicação web de cartas colecionáveis inspiradas no Pokémon TCG alimentada dinamicamente pela PokéAPI, oferecendo catálogo paginado, busca com debounce, filtros por tipo e geração, ordenação, visualização detalhada (com cadeia evolutiva, variantes visuais e golpes), favoritos e gestão local de deck, sustentados por cache de requisições, tratamento de falhas com fallback, acessibilidade, responsividade e tipagem estrita isolando as regras de domínio da interface. Como regras de negócio, a aplicação normaliza o HP base e calcula o custo de recuo de forma determinística, utiliza o tipo primário (e eventual secundário) para definir identidade visual, fraquezas e resistências, seleciona golpes fixos com custo de energia derivado do poder, classifica o estágio evolutivo (Básica, Estágio 1 ou Estágio 2) a partir da cadeia da espécie, higieniza textos e identificadores externos e valida a montagem de decks com limite padrão de até 4 cópias por carta e 60 cartas no total.
 ---
 
 

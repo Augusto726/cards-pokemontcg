@@ -1,9 +1,9 @@
 async function carregarCardsPorTipo(tipo, idContainer) {
     const container = document.getElementById(idContainer);
     const template = document.getElementById('template-card');
-    
-    container.innerHTML = '<div class="loading">Invocando cartas elementais...</div>';
-    
+
+
+container.innerHTML = '<div class="loading">Invocando cartas elementais...</div>';
     try {
         const resTipo = await fetch(`https://pokeapi.co/api/v2/type/${tipo}`);
         const dadosTipo = await resTipo.json();
@@ -39,7 +39,7 @@ async function carregarCardsPorTipo(tipo, idContainer) {
             clone.querySelector('.peso').textContent = peso;
             clone.querySelector('.xp').textContent = xpBase;
             clone.querySelector('.moves').textContent = quatroMoves;
-            clone.querySelector('.tipos').innerHTML = badges; // innerHTML usado para renderizar as tags <span>
+            clone.querySelector('.tipos').innerHTML = badges; // innerHTML usado para funcionar com a tag <span>
 
             // Adiciona o card preenchido na galeria
             container.appendChild(clone);
