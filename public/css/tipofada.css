@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 
+body {
+    background-color: #ffcefd;
+    font-family: sans-serif;
+}
+
 main {
     color: white;
 }
@@ -30,76 +35,107 @@ main {
 }
 
 a {
-    color: rgb(235, 234, 234);
+    color: rgb(221, 218, 218);
     font-size: 20px;
     text-decoration: none;
-    transition: 200ms ease;
+    transition: 0.2s ease;
 }
 
 a:hover {
-    font-size: 25px;
+    font-size: 23px;
     color: rgb(253, 253, 253);
 }
 
-body {
-    background-color: #f8dee6;
-    color: white;
-    font-family: sans-serif;
-}
-
 #titulo {
-    background-color: #EE99AC;
+    background-color: #ff52f1;
     text-align: center;
-    width: 35%;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 1%;
-    font-size: 40px;
+    width: fit-content;
+    min-width: 35%;
+    margin: 20px auto;
+    padding: 15px 30px;
+    font-size: 28px;
     border-radius: 15px;
 }
 
-#galeria {
+/* Galeria ajustada para o ID correto e com quebra de linha (3 cards por linha) */
+#galeria-cards {
     display: flex;
+    flex-wrap: wrap;
     gap: 25px;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    align-content:center;
-    justify-content:space-evenly;
+    justify-content: center;
+    padding: 20px;
 }
 
-.card{
-    background-color: #EE99AC;
-    width: 30%;
-    padding: 1%;
+/* Define a largura de cada coluna/card (3 por linha) */
+.container-card {
+    width: calc(33.333% - 25px);
+    min-width: 280px;
+    display: flex;
+}
+
+.card {
+    background-color: #fc65f4;
+    width: 100%;
+    padding: 20px;
     border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.card p {
-    font-size: 20px;
-}
-
-.card img {
-    height: auto;
-    width: 400px;
-    border-radius: 15px;
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
 }
 
 .cards-imagem {
     text-align: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    border-radius: 15px;
 }
 
 .card h3 {
-    font-size: 30px;
+    font-size: 28px;
+    text-align: center;
+    text-transform: capitalize;
+    margin: 5px 0;
+}
+
+.card p {
+    font-size: 18px;
+}
+
+/* Estilo para as badges de tipo */
+.badge {
+    display: inline-block;
+    background-color: #ff52f1;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 14px;
+    margin-right: 5px;
+    text-transform: capitalize;
+}
+
+/* Mensagens de carregamento e erro */
+.loading, .erro {
+    font-size: 24px;
+    background-color: #ff52f1;
+    padding: 20px 40px;
+    border-radius: 15px;
     text-align: center;
 }
 
-.card:hover {
-    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
-    transition: 0.4s ease;
-}
-
 footer {
-    background-color: #EE99AC;
+    background-color: #ff52f1;
     color: white;
     margin: 20px;
     padding: 30px 20px 15px 20px;
@@ -107,11 +143,9 @@ footer {
     transition: 200ms ease;
 }
 
-
 footer:hover {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
-
 
 #footer-conteudo {
     display: flex;
@@ -119,7 +153,6 @@ footer:hover {
     gap: 30px;
     margin-bottom: 20px;
 }
-
 
 .footer-coluna {
     flex: 1;

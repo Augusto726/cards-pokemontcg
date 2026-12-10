@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Pokemon TCG - Fantasma</title>
+    <title>Pokemon TCG - fada</title>
     <link rel="stylesheet" href="../css/tipofantasma.css">
 </head>
 <body>
@@ -26,40 +26,45 @@
     </header>
     <main>
         <div id="titulo">
-        <h2>Pokémons Tipo Fantasma</h2>
+            <h2>Pokémons Tipo fantasma</h2>
         </div>
-        <template id="galeria">
-            <div class="card">
-            <div class="cards-imagem">
-                <img id="imagem-poke" alt="">
-            </div>
-            <div id="card-escrito">
-                <h3 class="nome-poke"></h3>
-                <p><strong>Movimentos:</strong><span class="movimentos"></span></p>
-                <p><strong>Habilidades: </strong><span class="habilidades"></span></p>
-                <p><strong>Tipos: </strong><span class="tipos"></span></p>
-                <p><strong>Versão do Jogo: </strong><span class="versao-jogo"></span></p>
-                <p><strong>Itens: </strong><span class="itens"></span></p>
-                <p><strong>Pokédexes: </strong><span class="pokedexes"></span></p>
-            </div>
+        
+        <div id="galeria-cards" data-tipo="8"></div>
+
+        <!-- Template do Card -->
+        <template id="template-card" data-tipo="8">
+            <div class="container-card">
+                <div class="card">
+                    <div class="cards-imagem">
+                        <img src="" class="imagem-poke" alt="">
+                    </div>
+                    <h3 class="nome-poke"></h3>
+                    <p><strong>Altura:</strong> <span class="altura"></span></p>
+                    <p><strong>Peso:</strong> <span class="peso"></span></p>
+                    <p><strong>XP Base:</strong> <span class="xp"></span></p>
+                    <p><strong>Movimentos base:</strong> <span class="moves"></span></p>
+                    <p><strong>Tipos:</strong> <span class="tipos"></span></p>
+                </div>
             </div>
         </template>
     </main>
     <footer>
-    <div id="footer-conteudo">
-        <div class="footer-coluna">
-            <h3>TCG Online</h3>
-            <p>O seu catálogo de cards Pokémon TCG. Explore tipos, estratégias e conheça os Pokémon em destaque.</p>
+        <div id="footer-conteudo">
+            <div class="footer-coluna">
+                <h3>TCG Online</h3>
+                <p>O seu catálogo de cards Pokémon TCG. Explore tipos, estratégias e conheça os Pokémon em destaque.</p>
+            </div>
+            <div class="footer-coluna">
+                <h3>Navegação</h3>
+                <a href="/">Início</a>
+                <a href="pages/tipogelo.html">Tipo Gelo</a>
+                <a href="pages/tipoagua.html">Tipo Água</a>
+                <a href="pages/tipofantasma.html">Tipo Fantasma</a>
+                <a href="pages/tipofada.html">Tipo Fada</a>
+                <a href="pages/sobre.html">Sobre nós</a>
+            </div>
         </div>
-        <div class="footer-coluna">
-            <h3>Navegação</h3>
-            <a href="/">Início</a>
-            <a href="pages/tipogelo.html">Tipo Gelo</a>
-            <a href="pages/tipoagua.html">Tipo Água</a>
-            <a href="pages/tipofantasma.html">Tipo Fantasma</a>
-            <a href="pages/tipofada.html">Tipo Fada</a>
-            <a href="pages/sobre.html">Sobre nós</a>
-        </div>
-</footer>
+    </footer>
+    <script src="../script/script.js" defer></script>
 </body>
 </html>
