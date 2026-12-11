@@ -1,0 +1,187 @@
+* {
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    color: white;
+}
+
+#header-g {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffeabe;
+    margin: 1%;
+    padding: 1%;
+    border-radius: 20px;
+}
+
+#header-direita {
+    display: flex;
+    gap: 25px;
+    text-align: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+}
+
+header a {
+    font-weight: 550;
+        color: black;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+header a:hover {
+    font-size: 25px;
+    color: black;
+}
+
+body {
+    background-color: #fff7e6;
+}
+
+#titulo {
+    background-color: #ffeabe;
+    text-align: center;
+    width: 35%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 1%;
+    font-size: 40px;
+    border-radius: 15px;
+    color: black;
+}
+
+#time {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    gap: 3%;
+}
+
+.flashcard {
+  width: 500px;
+  height: 500px;
+  perspective: 1000px;
+  cursor: pointer;
+  margin-bottom: 3%;
+}
+
+.flashcard h2 {
+    font-size: 30px;
+    margin-top:3.5%;
+}
+
+.flashcard img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s ease;
+  transform-style: preserve-3d;
+}
+
+.flashcard:hover .flashcard-inner {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  padding: 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.flashcard-front {
+  background: #ffeabe;
+  color: #1e293b;
+}
+
+.flashcard-back {
+  background: #ffeabe;
+  color: #1e293b;
+  transform: rotateY(180deg);
+  text-align: center;
+}
+
+.titulo-back {
+    margin-bottom: 1%;
+    margin-top: 1%;
+}
+
+.escrita-back {
+    line-height: 20px;
+}
+
+footer {
+    background-color: #ffeabe;
+    color: black;
+    margin: 20px;
+    padding: 30px 20px 15px 20px;
+    border-radius: 20px;
+}
+
+
+footer:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: 200ms ease;
+}
+
+
+#footer-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+
+.footer-coluna {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.footer-coluna h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+}
+
+
+.footer-coluna p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: black;
+}
+
+
+.footer-coluna a {
+    font-size: 15px;
+    color: black;
+    text-decoration: none;
+    width: 200px;
+    transition: 400ms ease;
+}
